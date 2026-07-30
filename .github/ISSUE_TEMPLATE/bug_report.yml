@@ -1,0 +1,31 @@
+name: Prijava greške
+description: Prijavi problem na web stranici.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hvala što prijavljuješ problem. Napiši dovoljno konkretno da netko može ponoviti grešku. Ne šalji privatne podatke.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Što ne radi?
+      description: Opiši problem bez privatnih podataka.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Poveznica
+      placeholder: https://dvadesetjedan.com/...
+  - type: textarea
+    id: expected
+    attributes:
+      label: Što si očekivao?
+      description: Kako bi se stranica trebala ponašati ili izgledati?
+  - type: textarea
+    id: context
+    attributes:
+      label: Dodatni kontekst
+      description: Uređaj, preglednik, screenshot ili kratka napomena ako pomaže.
